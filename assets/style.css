@@ -289,6 +289,14 @@ section.first{border-top:0}
 .links{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px 16px}
 .links a{font-family:var(--mono);font-size:.73rem}
 
+.featured-project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  gap:clamp(20px,4vw,36px);align-items:center}
+.project-preview{overflow:hidden;border:1px solid var(--rule);border-radius:12px;
+  background:var(--paper-2);box-shadow:var(--shadow-soft)}
+.project-preview img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.project-eyebrow{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--brass);margin:0 0 6px}
+
 .tag{display:inline-block;vertical-align:2px;margin-left:9px;font-family:var(--mono);font-size:.61rem;
   letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:3px;
   font-weight:500;white-space:nowrap}
@@ -368,6 +376,7 @@ footer{border-top:1px solid var(--rule);padding:32px 0 50px;margin-top:10px}
 .social-strip img{width:15px;height:15px;display:block}
 body[data-theme="dark"] .chip img,body[data-theme="dark"] .social-strip img{filter:invert(1)}
 @media (max-width:620px){
+  .featured-project{grid-template-columns:1fr;gap:16px}
   .page-links{padding-top:22px}
   .page-links nav{gap:6px}
   .page-links a{font-size:.62rem;padding:7px 10px}
