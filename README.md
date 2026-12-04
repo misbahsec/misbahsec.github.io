@@ -19,6 +19,8 @@ Misbah_Al_Mamun_CV.pdf  Current CV
 assets/style.css        Shared responsive styling and theme variables
 assets/site.js          Theme toggle, active nav, mobile menu, and interactions
 images/profile.jpg      Profile portrait
+robots.txt              Crawler access rules and sitemap location
+sitemap.xml             Canonical public pages for search engines
 ```
 
 ## Features
@@ -43,6 +45,15 @@ git push origin main
 ```
 
 Repository: https://github.com/misbahsec/misbahsec.github.io
+
+## Search indexing
+
+`robots.txt` allows crawlers and points to `sitemap.xml`, which lists the
+site's canonical pages. To request indexing, add `https://misbahsec.github.io/`
+as a URL-prefix property in Google Search Console, verify ownership using the
+HTML file or meta-tag method, and submit `https://misbahsec.github.io/sitemap.xml`.
+Search engines decide when and whether to index pages; indexing and rankings
+are not guaranteed.
 
 ## Updating the site
 
