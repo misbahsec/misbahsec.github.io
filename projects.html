@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects — Misbah Al Mamun</title>
-<meta name="description" content="Open-source projects by Misbah Al Mamun: a Bengali–Syloti Nagri transliterator, a multilingual translator, and a CycleGAN season translator.">
+<meta name="description" content="NLP research and software projects by Misbah Al Mamun, including low-resource Bangla–Syloti Nagri machine translation.">
 <meta name="author" content="Misbah Al Mamun">
 <link rel="canonical" href="https://misbahsec.github.io/projects.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Projects — Misbah Al Mamun">
-<meta property="og:description" content="Open-source projects by Misbah Al Mamun: a Bengali–Syloti Nagri transliterator, a multilingual translator, and a CycleGAN season translator.">
+<meta property="og:description" content="NLP research and software projects by Misbah Al Mamun, including low-resource Bangla–Syloti Nagri machine translation.">
 <meta property="og:url" content="https://misbahsec.github.io/projects.html">
 <meta property="og:image" content="https://misbahsec.github.io/images/profile.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20260908">
+<link rel="stylesheet" href="assets/style.css?v=20261204">
 </head>
 <body>
 
@@ -44,14 +44,25 @@
   <div class="pagehead">
     <div class="wrap">
       <p class="eyebrow">Projects</p>
-      <h1>Code &amp; demos</h1>
-      <p>Things I built and shipped, with source you can read.</p>
+      <h1>Research &amp; software projects</h1>
+      <p>Low-resource NLP research first, alongside language tools and machine-learning demos.</p>
     </div>
   </div>
 
   <section class="first reveal">
     <div class="wrap">
       <div class="items">
+
+        <article class="item">
+          <h3>Bangla&ndash;Syloti Nagri Machine Translation</h3>
+          <p class="desc">Ongoing bidirectional machine translation research using a 20,141-entry three-way
+          parallel corpus and fine-tuned byte-level ByT5-small. Compared direct, pivot, and hybrid
+          BanglaT5&nbsp;+&nbsp;Syltrans pipelines with grouped splits that keep test sentences out of training.
+          The next-stage system combines exact match, retrieval-grounded generation, and low-confidence
+          flagging.</p>
+          <p class="links"><a href="datasets.html#bangla-syloti-corpus">Parallel corpus</a>
+            <a href="publications.html">Related research</a></p>
+        </article>
 
         <article class="item">
           <h3><a href="https://github.com/misbahsec/Syloti-Nagri-Bangla-Birdirectional-Transliterator">Syltrans</a></h3>
@@ -98,7 +109,7 @@
   <div class="wrap foot">
     <span>&copy; <span id="yr">2026</span> Misbah Al Mamun</span>
     <span class="social-strip" aria-label="Social media links">
-      <a href="mailto:misbah.am@sec.ac.bd" aria-label="Email">
+      <a href="mailto:misbahsec@gmail.com" aria-label="Email">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="m5 7 7 6 7-6"/></svg>
       </a>
       <a href="https://scholar.google.com/citations?user=eebOW48AAAAJ&amp;hl=en" aria-label="Google Scholar">

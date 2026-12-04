@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publications — Misbah Al Mamun</title>
-<meta name="description" content="Peer-reviewed publications and manuscripts under review by Misbah Al Mamun.">
+<meta name="description" content="Peer-reviewed papers and ICCIT 2026 acceptances by NLP researcher Misbah Al Mamun.">
 <meta name="author" content="Misbah Al Mamun">
 <link rel="canonical" href="https://misbahsec.github.io/publications.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Publications — Misbah Al Mamun">
-<meta property="og:description" content="Peer-reviewed publications and manuscripts under review by Misbah Al Mamun.">
+<meta property="og:description" content="Peer-reviewed papers and ICCIT 2026 acceptances by NLP researcher Misbah Al Mamun.">
 <meta property="og:url" content="https://misbahsec.github.io/publications.html">
 <meta property="og:image" content="https://misbahsec.github.io/images/profile.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20260908">
+<link rel="stylesheet" href="assets/style.css?v=20261204">
 </head>
 <body>
 
@@ -45,7 +45,7 @@
     <div class="wrap">
       <p class="eyebrow">Publications</p>
       <h1>Papers</h1>
-      <p>Two peer-reviewed IEEE conference papers, four manuscripts under review, one project ongoing.</p>
+      <p>Two peer-reviewed IEEE papers, five papers accepted or conditionally accepted at ICCIT 2026, and ongoing low-resource machine translation research.</p>
     </div>
   </div>
 
@@ -77,52 +77,48 @@
 
   <section class="reveal">
     <div class="wrap">
-      <div class="sechead"><h2>Under review</h2><span class="count">4</span></div>
+      <div class="sechead"><h2>Accepted at ICCIT 2026</h2><span class="count">5</span></div>
       <div class="items">
 
         <article class="item">
-          <h3>Swara boundary detection in Indian classical flute<span class="tag rev">Under review</span></h3>
-          <p class="desc">A systematic comparison of five acoustic feature representations &mdash; MFCC, Log-Mel,
-          pitch, RMS and CQT &mdash; for automatic swara boundary segmentation with an attention-guided CRNN,
-          trained on synthetic melodies and evaluated on real recordings. Attention-pattern analysis
-          explains why the features differ.</p>
+          <h3>SylEmotions: A Dual-Script Corpus and Benchmark for Emotion Detection in Low-Resource Sylheti<span class="tag acc">Accepted &middot; oral</span></h3>
+          <p class="meta">ICCIT 2026 &mdash; accepted, to appear</p>
         </article>
 
         <article class="item">
-          <h3>SylEmotions: emotion detection in Sylheti<span class="tag rev">Under review</span></h3>
-          <p class="desc">A dual-script Sylheti emotion corpus in both Syloti Nagri and Bangla script,
-          covering seven classes, benchmarked across classical, character-level and pretrained-transformer
-          models to contrast native-script against transliterated performance.</p>
+          <h3>Benchmarking PEFT Strategies for Fine-Grained Bangla Misogyny Detection: A Comparative Study with SHAP-Based Interpretability<span class="tag acc">Accepted &middot; oral</span></h3>
+          <p class="meta">ICCIT 2026 &mdash; accepted, to appear</p>
         </article>
 
         <article class="item">
-          <h3>Equity-aware parliamentary speech attribution<span class="tag rev">Under review</span></h3>
-          <p class="desc">Comparative fine-tuning of DistilBERT under five class-imbalance-mitigation
-          strategies for party attribution on the UK Hansard corpus, 1979&ndash;2018.</p>
+          <h3>Equity-Aware Comparative Fine-Tuning of DistilBERT for Parliamentary Party Attribution on the Hansard Corpus<span class="tag cond">Conditional &middot; poster</span></h3>
+          <p class="meta">ICCIT 2026 &mdash; conditionally accepted, to appear</p>
         </article>
 
         <article class="item">
-          <h3>Bangla misogyny detection<span class="tag rev">Under review</span></h3>
-          <p class="desc">Full fine-tuning benchmarked against LoRA-based parameter-efficient fine-tuning on
-          BanglaBERT, XLM-RoBERTa and Qwen2.5-1.5B for fine-grained misogyny categorisation on the
-          OMANISHA benchmark, with SHAP-based interpretability and error analysis.</p>
+          <h3>The Recovery Curve: Modeling Reputation Recovery After Rating Damage Events in Online Business Reviews<span class="tag acc">Accepted &middot; oral</span></h3>
+          <p class="meta">ICCIT 2026 &mdash; accepted, to appear</p>
         </article>
 
+        <article class="item">
+          <h3>A Comparative Study of Acoustic Features for Swara Boundary Detection in Indian Classical Flute Melodies<span class="tag cond">Conditional &middot; poster</span></h3>
+          <p class="meta">ICCIT 2026 &mdash; conditionally accepted, to appear</p>
+        </article>
       </div>
-      <!-- When one of these is accepted: move the article block up into "Peer-reviewed",
-           swap the tag to <span class="tag pub">Published</span>, and add authors, venue and DOI. -->
     </div>
   </section>
 
   <section class="reveal">
     <div class="wrap">
-      <div class="sechead"><h2>In progress</h2><span class="count">1</span></div>
+      <div class="sechead"><h2>Ongoing research</h2><span class="count">1</span></div>
       <div class="items">
         <article class="item">
-          <h3>Bangla&ndash;Sylheti Nagri machine translation<span class="tag wip">Ongoing</span></h3>
-          <p class="desc">A three-tier hybrid pipeline &mdash; exact match, then RAG-grounded generation, then
-          flagging &mdash; with ByT5-small fine-tuning on a self-built parallel corpus. The work argues for
-          byte-level models on language pairs whose script the model has never seen.</p>
+          <h3>Bangla&ndash;Syloti Nagri Machine Translation<span class="tag wip">Ongoing</span></h3>
+          <p class="desc">Built a 20,141-entry three-way parallel corpus and fine-tuned byte-level ByT5-small for
+          bidirectional Bangla&nbsp;&harr;&nbsp;Syloti Nagri translation. Direct, pivot, and hybrid
+          BanglaT5&nbsp;+&nbsp;Syltrans pipelines were compared using grouped splits to prevent test-sentence
+          leakage. Current work extends this into exact-match, retrieval-grounded generation, and
+          low-confidence flagging tiers.</p>
         </article>
       </div>
     </div>
@@ -144,7 +140,7 @@
   <div class="wrap foot">
     <span>&copy; <span id="yr">2026</span> Misbah Al Mamun</span>
     <span class="social-strip" aria-label="Social media links">
-      <a href="mailto:misbah.am@sec.ac.bd" aria-label="Email">
+      <a href="mailto:misbahsec@gmail.com" aria-label="Email">
         <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="m5 7 7 6 7-6"/></svg>
       </a>
       <a href="https://scholar.google.com/citations?user=eebOW48AAAAJ&amp;hl=en" aria-label="Google Scholar">

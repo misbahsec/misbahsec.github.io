@@ -1,16 +1,17 @@
 # misbahsec.github.io
 
-Personal portfolio and research website for Misbah Al Mamun, focused on machine
-learning, NLP, low-resource language technology, datasets, and audio research.
+Personal portfolio and research website for Misbah Al Mamun, with a primary
+focus on low-resource NLP, Bangla–Sylheti machine translation, and multilingual
+language resources, alongside supporting audio signal-processing research.
 
 Live site: **https://misbahsec.github.io/**
 
 ## Contents
 
 ```
-index.html              Home, research summary, news, social links, and CV button
+index.html              NLP-focused profile, research summary, news, and CV button
 background.html         Education, thesis, technical skills, and CV download
-publications.html       Publications and research status
+publications.html       Peer-reviewed publications, ICCIT 2026 acceptances, and ongoing research
 datasets.html           Research datasets and corpora
 projects.html           Code, demos, and software projects
 achievements.html       Service, honors, and leadership
