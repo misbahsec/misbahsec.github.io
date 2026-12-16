@@ -140,11 +140,11 @@
         <p>I am an NLP researcher and a Computer Science and Engineering graduate of Sylhet Engineering
         College, affiliated with Shahjalal University of Science and Technology. My work centers on
         low-resource and multilingual language technology, especially Bangla and Sylheti.</p>
-        <p>I led the construction of a 20,141-entry Bangla&ndash;Syloti Nagri parallel corpus and use it for
-        bidirectional translation, with grouped splits so no test sentence appears in training. A hybrid of
-        BanglaT5, fine-tuned for Bangla&nbsp;&harr;&nbsp;Sylheti, and my rule-based Syltrans transliterator reaches
-        45.3 BLEU / 67.7 chrF++ for Bangla&nbsp;&rarr;&nbsp;Syloti Nagri, against 42.2 / 65.8 for direct byte-level
-        ByT5. I also work on Sylheti emotion detection and on Bangla misogyny detection with
+        <p>With collaborators, I built a 20,141-entry three-way corpus of Bangla, Sylheti in Bangla script and
+        Syloti Nagri, writing the majority of the Sylheti translations myself. My translation system is a hybrid
+        of BanglaT5, fine-tuned for Bangla&nbsp;&harr;&nbsp;Sylheti, and my rule-based Syltrans transliterator for
+        the script step. On a 2,014-sentence test set with no sentence shared with training, Bangla&nbsp;&rarr;&nbsp;Sylheti
+        reaches 40.9 BLEU / 64.6 chrF++ (45.3 / 67.7 after conversion to Syloti Nagri). I also work on Sylheti emotion detection and on Bangla misogyny detection with
         parameter-efficient fine-tuning and SHAP-based interpretability. Audio signal processing for Indian
         classical flute is a complementary research area.</p>
       </div>

@@ -77,7 +77,7 @@
 
         <article class="item">
           <h3>Bangla&ndash;Syloti Nagri Machine Translation</h3>
-          <p class="desc">Built a three-way parallel corpus of 20,141 sentences (with support from collaborators) and trained bidirectional Bangla&nbsp;&harr;&nbsp;Syloti Nagri translation models on it, using grouped splits so no test sentence appears in training. Compared direct byte-level ByT5-small, a pivot through Sylheti in Bangla script, and a hybrid of BanglaT5 (fine-tuned for Bangla&nbsp;&harr;&nbsp;Sylheti) with my rule-based Syltrans for the script step. The hybrid reaches 45.3 BLEU / 67.7 chrF++ for Bangla&nbsp;&rarr;&nbsp;Syloti Nagri, against 42.2 / 65.8 for direct ByT5. Now adding retrieval-grounded generation and flagging of low-confidence output.</p>
+          <p class="desc">Built a 20,141-sentence three-way corpus (Bangla, Sylheti in Bangla script, Syloti Nagri); I wrote the majority of the Sylheti translations, with collaborators contributing the rest. Built a hybrid translation system: BanglaT5 fine-tuned for Bangla&nbsp;&harr;&nbsp;Sylheti, with my rule-based Syltrans transliterator for the script step. On a 2,014-sentence test set with no sentence shared with training, Bangla&nbsp;&rarr;&nbsp;Sylheti reaches 40.9 BLEU / 64.6 chrF++ (45.3 / 67.7 after conversion to Syloti Nagri). Now adding retrieval-grounded generation and flagging of low-confidence output.</p>
           <p class="links"><a href="datasets.html#bangla-syloti-corpus">Parallel corpus</a>
             <a href="publications.html">Related research</a></p>
         </article>
