@@ -63,30 +63,28 @@
             <p class="project-eyebrow">UI preview</p>
             <h3>SylTranslate</h3>
             <p class="desc">A Bangla ↔ Syloti Nagri translation interface with a dual-panel editor,
-            live-typing mode, example phrases, and script-aware output controls. The app runs on a
-            local host and is shared through an ngrok tunnel; the live link works while both are
-            running.</p>
+            live-typing mode, example phrases, and script-aware output controls. A live demo is
+            available on request.</p>
+            <!-- The ngrok link only works while the local machine is running. Put a link back here
+                 once the app is hosted somewhere permanent (e.g. a Hugging Face Space).
             <p class="links">
               <a href="https://saffron-fiddling-daunting.ngrok-free.dev/?utm_source=portfolio&amp;utm_medium=project_card&amp;utm_campaign=syltranslate"
                  target="_blank" rel="noopener noreferrer">Open live app</a>
             </p>
+            -->
           </div>
         </article>
 
         <article class="item">
           <h3>Bangla&ndash;Syloti Nagri Machine Translation</h3>
-          <p class="desc">Ongoing bidirectional machine translation research using a 20,141-entry three-way
-          parallel corpus and fine-tuned byte-level ByT5-small. Compared direct, pivot, and hybrid
-          BanglaT5&nbsp;+&nbsp;Syltrans pipelines with grouped splits that keep test sentences out of training.
-          The next-stage system combines exact match, retrieval-grounded generation, and low-confidence
-          flagging.</p>
+          <p class="desc">Built a three-way parallel corpus of 20,141 sentences (with support from collaborators) and trained bidirectional Bangla&nbsp;&harr;&nbsp;Syloti Nagri translation models on it, using grouped splits so no test sentence appears in training. Compared direct byte-level ByT5-small, a pivot through Sylheti in Bangla script, and a hybrid of BanglaT5 (fine-tuned for Bangla&nbsp;&harr;&nbsp;Sylheti) with my rule-based Syltrans for the script step. The hybrid reaches 45.3 BLEU / 67.7 chrF++ for Bangla&nbsp;&rarr;&nbsp;Syloti Nagri, against 42.2 / 65.8 for direct ByT5. Now adding retrieval-grounded generation and flagging of low-confidence output.</p>
           <p class="links"><a href="datasets.html#bangla-syloti-corpus">Parallel corpus</a>
             <a href="publications.html">Related research</a></p>
         </article>
 
         <article class="item">
           <h3><a href="https://github.com/misbahsec/Syloti-Nagri-Bangla-Birdirectional-Transliterator">Syltrans</a></h3>
-          <p class="desc">A bidirectional Bengali &#8646; Syloti Nagri transliterator: a rule-based Flask engine
+          <p class="desc">A bidirectional Bangla &#8646; Syloti Nagri transliterator: a rule-based Flask engine
           behind a dual-panel web interface that converts as you type.</p>
           <p class="links">
             <a href="https://syloti-nagri-bangla-birdirectional.onrender.com/">Live demo</a>
